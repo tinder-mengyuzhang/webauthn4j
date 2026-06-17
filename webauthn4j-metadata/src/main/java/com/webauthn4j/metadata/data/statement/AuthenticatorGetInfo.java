@@ -123,7 +123,7 @@ public class AuthenticatorGetInfo {
 
     @JsonProperty("vendorPrototypeConfigCommands")
     @Nullable
-    private final List<Integer> vendorPrototypeConfigCommands;
+    private final List<Long> vendorPrototypeConfigCommands;
 
     @JsonProperty("attestationFormats")
     @Nullable
@@ -187,7 +187,7 @@ public class AuthenticatorGetInfo {
             @JsonProperty("uvModality") @Nullable Set<UserVerificationMethod> uvModality,
             @JsonProperty("certifications") @Nullable Map<String, Object> certifications,
             @JsonProperty("remainingDiscoverableCredentials") @Nullable Integer remainingDiscoverableCredentials,
-            @JsonProperty("vendorPrototypeConfigCommands") @Nullable List<Integer> vendorPrototypeConfigCommands,
+            @JsonProperty("vendorPrototypeConfigCommands") @Nullable List<Long> vendorPrototypeConfigCommands,
             @JsonProperty("attestationFormats") @Nullable List<String> attestationFormats,
             @JsonProperty("uvCountSinceLastPinEntry") @Nullable Integer uvCountSinceLastPinEntry,
             @JsonProperty("longTouchForReset") @Nullable Boolean longTouchForReset,
@@ -325,7 +325,7 @@ public class AuthenticatorGetInfo {
         return remainingDiscoverableCredentials;
     }
 
-    public @Nullable List<Integer> getVendorPrototypeConfigCommands() {
+    public @Nullable List<Long> getVendorPrototypeConfigCommands() {
         return vendorPrototypeConfigCommands;
     }
 

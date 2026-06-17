@@ -58,7 +58,7 @@ class AuthenticatorGetInfoTest {
         assertThat(info.getUvModality()).containsExactly(UserVerificationMethod.FINGERPRINT_INTERNAL);
         assertThat(info.getCertifications()).containsKey("FIDO");
         assertThat(info.getRemainingDiscoverableCredentials()).isEqualTo(25);
-        assertThat(info.getVendorPrototypeConfigCommands()).containsExactly(1, 2);
+        assertThat(info.getVendorPrototypeConfigCommands()).containsExactly(1L, 2L);
         assertThat(info.getAttestationFormats()).containsExactly("packed", "fido-u2f");
         assertThat(info.getUvCountSinceLastPinEntry()).isEqualTo(3);
         assertThat(info.getLongTouchForReset()).isTrue();
